@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1040" viewBox="0 0 1800 1040">
+<defs>
+<marker id="arrowInk" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L9,3 L0,6 Z" fill="#16212a"/>
+</marker>
+<marker id="arrowTeal" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L9,3 L0,6 Z" fill="#208f87"/>
+</marker>
+<marker id="arrowLine" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L9,3 L0,6 Z" fill="#cfd8d3"/>
+</marker>
+</defs>
+<rect x="0.0" y="0.0" width="1800.0" height="1040.0" rx="0.0" fill="#ffffff" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="64.0" y="62.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:31px;font-weight:800;fill:#16212a;letter-spacing:0px;">Why the orientation bias is mechanistically surprising</text>
+<text x="66.0" y="99.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:400;fill:#596864;letter-spacing:0px;">A free linearized eccDNA inserted at an unrelated DSB should be orientation-symmetric. The data require a symmetry-breaking step.</text>
+<rect x="58.0" y="132.0" width="812.0" height="716.0" rx="8.0" fill="#f6f9f8" stroke="#cfd8d3" stroke-width="1.2" opacity="1.000"/>
+<rect x="930.0" y="132.0" width="812.0" height="716.0" rx="8.0" fill="#f6f9f8" stroke="#cfd8d3" stroke-width="1.2" opacity="1.000"/>
+<text x="90.0" y="181.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:24px;font-weight:800;fill:#16212a;letter-spacing:0px;">Null model: free donor + independent DSB</text>
+<text x="90.0" y="212.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:400;fill:#596864;letter-spacing:0px;">The new break has no memory of the source-strand direction.</text>
+<text x="962.0" y="181.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:24px;font-weight:800;fill:#16212a;letter-spacing:0px;">Symmetry-breaking model: end-primed copying</text>
+<text x="962.0" y="212.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:400;fill:#596864;letter-spacing:0px;">A resected genomic end chooses one circle strand and one copy direction.</text>
+<line x1="112.0" y1="304.0" x2="472.0" y2="304.0" stroke="#98a7a2" stroke-width="6.0" stroke-linecap="round"/>
+<rect x="198.0" y="272.0" width="100.0" height="62.0" rx="6.0" fill="#208f87" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="248.0" y="311.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:800;fill:#ffffff;letter-spacing:0px;">A</text>
+<line x1="218.0" y1="303.0" x2="267.0" y2="303.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="268.0,295.0 286.0,303.0 268.0,311.0" fill="#ffffff"/>
+<rect x="318.0" y="272.0" width="100.0" height="62.0" rx="6.0" fill="#b28a3f" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="368.0" y="311.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:800;fill:#ffffff;letter-spacing:0px;">B</text>
+<line x1="338.0" y1="303.0" x2="387.0" y2="303.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="388.0,295.0 406.0,303.0 388.0,311.0" fill="#ffffff"/>
+<text x="198.0" y="361.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:400;fill:#596864;letter-spacing:0px;">reference source order: A then B</text>
+<circle cx="637" cy="304" r="74" fill="none" stroke="#edf2ef" stroke-width="20"/>
+<path d="M 569.9 272.7 A 74.0 74.0 0 1 0 707.4 326.9" fill="none" stroke="#208f87" stroke-width="20.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 705.6 331.7 A 74.0 74.0 0 0 1 566.6 281.1" fill="none" stroke="#b28a3f" stroke-width="20.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="623.0" y="369.0" width="28.0" height="18.0" rx="4.0" fill="#c94f44" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="637.0" y="412.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;font-weight:800;fill:#c94f44;letter-spacing:0px;">B|A circle junction</text>
+<path d="M 446.0 284.0 C 502.0 228.0, 564.0 229.0, 598.0 263.0" fill="none" stroke="#cfd8d3" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowLine)"/>
+<line x1="174.0" y1="458.0" x2="293.5" y2="458.0" stroke="#98a7a2" stroke-width="7.0" stroke-linecap="round"/>
+<line x1="332.5" y1="458.0" x2="452.0" y2="458.0" stroke="#98a7a2" stroke-width="7.0" stroke-linecap="round"/>
+<line x1="293.5" y1="458.0" x2="310.2" y2="480.0" stroke="#98a7a2" stroke-width="4.0" stroke-linecap="round"/>
+<line x1="332.5" y1="458.0" x2="315.8" y2="436.0" stroke="#98a7a2" stroke-width="4.0" stroke-linecap="round"/>
+<text x="182.0" y="419.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:400;fill:#596864;letter-spacing:0px;">recipient DSB</text>
+<line x1="552.0" y1="458.0" x2="746.0" y2="458.0" stroke="#cfd8d3" stroke-width="3.0" stroke-linecap="round" marker-end="url(#arrowLine)"/>
+<text x="579.0" y="424.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:400;fill:#596864;letter-spacing:0px;">random ligation</text>
+<rect x="144.0" y="540.0" width="575.0" height="130.0" rx="8.0" fill="#ffffff" stroke="#cfd8d3" stroke-width="1.2" opacity="1.000"/>
+<text x="168.0" y="575.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:800;fill:#208f87;letter-spacing:0px;">Outcome 1</text>
+<line x1="172.0" y1="620.0" x2="295.0" y2="620.0" stroke="#98a7a2" stroke-width="7.0" stroke-linecap="round"/>
+<rect x="295.0" y="609.0" width="18.0" height="22.0" rx="4.0" fill="#c94f44" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<rect x="313.0" y="592.0" width="96.0" height="56.0" rx="6.0" fill="#b28a3f" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="361.0" y="628.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:800;fill:#ffffff;letter-spacing:0px;">B</text>
+<line x1="333.0" y1="620.0" x2="378.0" y2="620.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="379.0,612.0 397.0,620.0 379.0,628.0" fill="#ffffff"/>
+<rect x="423.0" y="592.0" width="96.0" height="56.0" rx="6.0" fill="#208f87" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="471.0" y="628.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:800;fill:#ffffff;letter-spacing:0px;">A</text>
+<line x1="443.0" y1="620.0" x2="488.0" y2="620.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="489.0,612.0 507.0,620.0 489.0,628.0" fill="#ffffff"/>
+<rect x="519.0" y="609.0" width="18.0" height="22.0" rx="4.0" fill="#c94f44" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<line x1="537.0" y1="620.0" x2="679.0" y2="620.0" stroke="#98a7a2" stroke-width="7.0" stroke-linecap="round"/>
+<text x="565.0" y="575.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:800;fill:#208f87;letter-spacing:0px;">~50%</text>
+<text x="313.0" y="659.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:400;fill:#596864;letter-spacing:0px;">same source orientation</text>
+<rect x="144.0" y="686.0" width="575.0" height="130.0" rx="8.0" fill="#ffffff" stroke="#cfd8d3" stroke-width="1.2" opacity="1.000"/>
+<text x="168.0" y="721.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:800;fill:#d87a3d;letter-spacing:0px;">Outcome 2</text>
+<line x1="172.0" y1="766.0" x2="295.0" y2="766.0" stroke="#98a7a2" stroke-width="7.0" stroke-linecap="round"/>
+<rect x="295.0" y="755.0" width="18.0" height="22.0" rx="4.0" fill="#c94f44" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<rect x="313.0" y="738.0" width="96.0" height="56.0" rx="6.0" fill="#208f87" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="361.0" y="774.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:800;fill:#ffffff;letter-spacing:0px;">A</text>
+<line x1="389.0" y1="766.0" x2="344.0" y2="766.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="343.0,758.0 325.0,766.0 343.0,774.0" fill="#ffffff"/>
+<rect x="423.0" y="738.0" width="96.0" height="56.0" rx="6.0" fill="#b28a3f" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="471.0" y="774.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:800;fill:#ffffff;letter-spacing:0px;">B</text>
+<line x1="499.0" y1="766.0" x2="454.0" y2="766.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="453.0,758.0 435.0,766.0 453.0,774.0" fill="#ffffff"/>
+<rect x="519.0" y="755.0" width="18.0" height="22.0" rx="4.0" fill="#c94f44" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<line x1="537.0" y1="766.0" x2="679.0" y2="766.0" stroke="#98a7a2" stroke-width="7.0" stroke-linecap="round"/>
+<text x="565.0" y="721.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:800;fill:#d87a3d;letter-spacing:0px;">~50%</text>
+<text x="313.0" y="805.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:400;fill:#596864;letter-spacing:0px;">opposite source orientation</text>
+<text x="128.0" y="838.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:800;fill:#16212a;letter-spacing:0px;">Prediction: same and opposite source orientation should be roughly balanced.</text>
+<line x1="984.0" y1="304.0" x2="1344.0" y2="304.0" stroke="#98a7a2" stroke-width="6.0" stroke-linecap="round"/>
+<rect x="1070.0" y="272.0" width="100.0" height="62.0" rx="6.0" fill="#208f87" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="1120.0" y="311.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:800;fill:#ffffff;letter-spacing:0px;">A</text>
+<line x1="1090.0" y1="303.0" x2="1139.0" y2="303.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="1140.0,295.0 1158.0,303.0 1140.0,311.0" fill="#ffffff"/>
+<rect x="1190.0" y="272.0" width="100.0" height="62.0" rx="6.0" fill="#b28a3f" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="1240.0" y="311.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:800;fill:#ffffff;letter-spacing:0px;">B</text>
+<line x1="1210.0" y1="303.0" x2="1259.0" y2="303.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="1260.0,295.0 1278.0,303.0 1260.0,311.0" fill="#ffffff"/>
+<text x="1070.0" y="361.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:400;fill:#596864;letter-spacing:0px;">reference source order: A then B</text>
+<circle cx="1509" cy="304" r="74" fill="none" stroke="#edf2ef" stroke-width="20"/>
+<path d="M 1441.9 272.7 A 74.0 74.0 0 1 0 1579.4 326.9" fill="none" stroke="#208f87" stroke-width="20.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1577.6 331.7 A 74.0 74.0 0 0 1 1438.6 281.1" fill="none" stroke="#b28a3f" stroke-width="20.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1495.0" y="369.0" width="28.0" height="18.0" rx="4.0" fill="#c94f44" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="1509.0" y="430.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:13px;font-weight:800;fill:#c94f44;letter-spacing:0px;">B|A circle junction</text>
+<path d="M 1318.0 284.0 C 1374.0 228.0, 1436.0 229.0, 1470.0 263.0" fill="none" stroke="#cfd8d3" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowLine)"/>
+<line x1="1052.0" y1="450.0" x2="1171.5" y2="450.0" stroke="#98a7a2" stroke-width="7.0" stroke-linecap="round"/>
+<line x1="1210.5" y1="450.0" x2="1330.0" y2="450.0" stroke="#98a7a2" stroke-width="7.0" stroke-linecap="round"/>
+<line x1="1171.5" y1="450.0" x2="1188.2" y2="472.0" stroke="#98a7a2" stroke-width="4.0" stroke-linecap="round"/>
+<line x1="1210.5" y1="450.0" x2="1193.8" y2="428.0" stroke="#98a7a2" stroke-width="4.0" stroke-linecap="round"/>
+<rect x="1168.0" y="441.0" width="28.0" height="18.0" rx="4.0" fill="#c94f44" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<path d="M 1183 450 C 1250 520, 1366 506, 1498 386" fill="none" stroke="#c94f44" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="1208.0" y="527.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:800;fill:#c94f44;letter-spacing:0px;">terminal microhomology</text>
+<path d="M 1570.5 395.2 A 110.0 110.0 0 0 1 1427.3 230.4" fill="none" stroke="#208f87" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowTeal)"/>
+<text x="1348.0" y="229.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:800;fill:#208f87;letter-spacing:0px;">3&#x27; end primes</text>
+<text x="1348.0" y="253.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:800;fill:#208f87;letter-spacing:0px;">directional copying</text>
+<rect x="1032.0" y="552.0" width="632.0" height="151.0" rx="8.0" fill="#ffffff" stroke="#cfd8d3" stroke-width="1.2" opacity="1.000"/>
+<text x="1060.0" y="591.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:20px;font-weight:800;fill:#16212a;letter-spacing:0px;">Product enriched by this model</text>
+<line x1="1062.0" y1="644.0" x2="1185.0" y2="644.0" stroke="#98a7a2" stroke-width="7.0" stroke-linecap="round"/>
+<rect x="1185.0" y="633.0" width="18.0" height="22.0" rx="4.0" fill="#c94f44" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<rect x="1203.0" y="616.0" width="102.0" height="56.0" rx="6.0" fill="#b28a3f" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="1254.0" y="652.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:800;fill:#ffffff;letter-spacing:0px;">B</text>
+<line x1="1223.0" y1="644.0" x2="1274.0" y2="644.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="1275.0,636.0 1293.0,644.0 1275.0,652.0" fill="#ffffff"/>
+<rect x="1319.0" y="616.0" width="102.0" height="56.0" rx="6.0" fill="#208f87" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<text x="1370.0" y="652.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:23px;font-weight:800;fill:#ffffff;letter-spacing:0px;">A</text>
+<line x1="1339.0" y1="644.0" x2="1390.0" y2="644.0" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="1391.0,636.0 1409.0,644.0 1391.0,652.0" fill="#ffffff"/>
+<rect x="1421.0" y="633.0" width="18.0" height="22.0" rx="4.0" fill="#c94f44" stroke="none" stroke-width="0.0" opacity="1.000"/>
+<line x1="1439.0" y1="644.0" x2="1600.0" y2="644.0" stroke="#98a7a2" stroke-width="7.0" stroke-linecap="round"/>
+<text x="1203.0" y="693.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:400;fill:#596864;letter-spacing:0px;">BA circular permutation, same source orientation</text>
+<rect x="1032.0" y="724.0" width="632.0" height="87.0" rx="8.0" fill="#ffffff" stroke="#cfd8d3" stroke-width="1.2" opacity="1.000"/>
+<text x="1060.0" y="760.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:800;fill:#16212a;letter-spacing:0px;">Observed in same-chromosome AB-&gt;BA set</text>
+<text x="1060.0" y="794.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#208f87;letter-spacing:0px;">79/80 same orientation; Fisher p=8.3e-08 vs controls</text>
+<rect x="58.0" y="884.0" width="1684.0" height="100.0" rx="8.0" fill="#ffffff" stroke="#cfd8d3" stroke-width="1.2" opacity="1.000"/>
+<text x="88.0" y="923.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:21px;font-weight:800;fill:#16212a;letter-spacing:0px;">Take-home:</text>
+<text x="230.0" y="923.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#16212a;letter-spacing:0px;">Your objection is the point: a new DSB alone should not preserve orientation.</text>
+<text x="218.0" y="956.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:400;fill:#596864;letter-spacing:0px;">So the same-orientation excess argues against simple random reintegration and for a polarized repair/copying or annealing process.</text>
+</svg>

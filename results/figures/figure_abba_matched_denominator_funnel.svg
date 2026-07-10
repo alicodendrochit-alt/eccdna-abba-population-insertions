@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="445" viewBox="0 0 860 445">
+<rect x="0.0" y="0.0" width="860.0" height="445.0" rx="0.0" fill="#ffffff" stroke="none" stroke-width="0.0"/>
+<text x="58.0" y="44.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:800;fill:#16212a;letter-spacing:0px;">Filter</text>
+<text x="500.0" y="44.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:800;fill:#16212a;letter-spacing:0px;">All insertions</text>
+<text x="635.0" y="44.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:800;fill:#16212a;letter-spacing:0px;">AB-&gt;BA</text>
+<text x="790.0" y="44.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:800;fill:#16212a;letter-spacing:0px;">Fraction</text>
+<line x1="58.0" y1="62.0" x2="818.0" y2="62.0" stroke="#cfd8d3" stroke-width="1.2"/>
+<text x="58.0" y="79.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:800;fill:#16212a;letter-spacing:0px;">50-5,000 bp insertion with hg38 source</text>
+<text x="500.0" y="82.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#16212a;letter-spacing:0px;">22,489</text>
+<text x="635.0" y="82.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#126d68;letter-spacing:0px;">1,086</text>
+<text x="790.0" y="82.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#208f87;letter-spacing:0px;">4.83%</text>
+<line x1="58.0" y1="112.0" x2="818.0" y2="112.0" stroke="#e8eeeb" stroke-width="1"/>
+<text x="58.0" y="137.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:800;fill:#16212a;letter-spacing:0px;">&gt;=95% identity with source sequence</text>
+<text x="500.0" y="140.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#16212a;letter-spacing:0px;">4,180</text>
+<text x="635.0" y="140.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#126d68;letter-spacing:0px;">384</text>
+<text x="790.0" y="140.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#208f87;letter-spacing:0px;">9.19%</text>
+<line x1="58.0" y1="170.0" x2="818.0" y2="170.0" stroke="#e8eeeb" stroke-width="1"/>
+<text x="58.0" y="195.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:800;fill:#16212a;letter-spacing:0px;">No low-complexity or N-rich source</text>
+<text x="500.0" y="198.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#16212a;letter-spacing:0px;">1,382</text>
+<text x="635.0" y="198.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#126d68;letter-spacing:0px;">307</text>
+<text x="790.0" y="198.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#208f87;letter-spacing:0px;">22.21%</text>
+<line x1="58.0" y1="228.0" x2="818.0" y2="228.0" stroke="#e8eeeb" stroke-width="1"/>
+<text x="58.0" y="253.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:800;fill:#16212a;letter-spacing:0px;">Unique source sequence</text>
+<text x="500.0" y="256.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#16212a;letter-spacing:0px;">929</text>
+<text x="635.0" y="256.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#126d68;letter-spacing:0px;">302</text>
+<text x="790.0" y="256.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#208f87;letter-spacing:0px;">32.51%</text>
+<line x1="58.0" y1="286.0" x2="818.0" y2="286.0" stroke="#e8eeeb" stroke-width="1"/>
+<text x="58.0" y="311.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:800;fill:#16212a;letter-spacing:0px;">No transposon/simple-repeat overlap</text>
+<text x="500.0" y="314.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#16212a;letter-spacing:0px;">329</text>
+<text x="635.0" y="314.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#126d68;letter-spacing:0px;">82</text>
+<text x="790.0" y="314.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#208f87;letter-spacing:0px;">24.92%</text>
+<rect x="43.0" y="344.0" width="790.0" height="44.0" rx="6.0" fill="#f3f7f5" stroke="#cfd8d3" stroke-width="1.0"/>
+<text x="58.0" y="369.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:800;fill:#16212a;letter-spacing:0px;">merge same insertion + similar allele</text>
+<text x="500.0" y="372.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#16212a;letter-spacing:0px;">327</text>
+<text x="635.0" y="372.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#126d68;letter-spacing:0px;">82</text>
+<text x="790.0" y="372.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:18px;font-weight:800;fill:#208f87;letter-spacing:0px;">25.08%</text>
+</svg>

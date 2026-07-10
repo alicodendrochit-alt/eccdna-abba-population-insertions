@@ -1,0 +1,11 @@
+metric	scope	abba_count	abba_n	abba_fraction	control_count	control_n	control_fraction	fisher_p	odds_ratio_haldane
+same_chromosome	all final merged groups	80	82	0.975610	219	245	0.893878	0.0215905	3.88747
+same_orientation	same-chromosome groups only	79	80	0.987500	162	219	0.739726	8.28338e-08	18.7538
+flanking exact MH >=3 bp	all final merged groups	8	82	0.097561	36	245	0.146939	0.349587	0.654868
+terminal exact MH >=3 bp	all final merged groups	3	82	0.036585	1	245	0.004082	0.0501292	7.1761
+flanking fuzzy MH >=5 bp	all final merged groups	5	82	0.060976	35	245	0.142857	0.0527567	0.420809
+terminal fuzzy MH >=5 bp	all final merged groups	23	82	0.280488	10	245	0.040816	1.27295e-08	8.85834
+slop5 flanking exact MH >=3 bp	all final merged groups	74	82	0.902439	218	245	0.889796	0.838902	1.10311
+slop5 terminal exact MH >=3 bp	all final merged groups	21	82	0.256098	56	245	0.228571	0.652558	1.17253
+slop5 flanking fuzzy MH >=5 bp	all final merged groups	76	82	0.926829	212	245	0.865306	0.169339	1.85538
+slop5 terminal fuzzy MH >=5 bp	all final merged groups	69	82	0.841463	181	245	0.738776	0.0707641	1.82951

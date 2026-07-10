@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Large raw and intermediate genomics files
+data/raw/
+data/annotations/
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+*.paf
+*.bam
+*.bai
+*.cram
+*.crai
+*.bcf
+*.vcf.gz
+*.vcf.gz.tbi
+
+# Keep lightweight final uncompressed VCFs in data/processed/
+!data/processed/*.vcf
+
+# Local logs and render scratch
+*.log
+docx_render_tmp/
+tmp/

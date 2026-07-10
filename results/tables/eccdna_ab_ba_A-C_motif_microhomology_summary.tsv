@@ -1,0 +1,505 @@
+group	category	item	count	denominator	fraction	value
+A-C	counts	candidate_rows	84			84
+A-C	counts	unique_variant_alleles	83			83
+A-C	microhomology	flanking_exact_ge3	9	84	0.107143	
+A-C	microhomology	flanking_exact_mean_bp		84		0.9881
+A-C	microhomology	flanking_exact_median_bp		84		0.0000
+A-C	flanking_exact_length_distribution	0	45	84	0.535714	
+A-C	flanking_exact_length_distribution	1	22	84	0.261905	
+A-C	flanking_exact_length_distribution	2	8	84	0.095238	
+A-C	flanking_exact_length_distribution	3	7	84	0.083333	
+A-C	flanking_exact_length_distribution	4	1	84	0.011905	
+A-C	flanking_exact_length_distribution	5	0	84	0.000000	
+A-C	flanking_exact_length_distribution	6	0	84	0.000000	
+A-C	flanking_exact_length_distribution	7	0	84	0.000000	
+A-C	flanking_exact_length_distribution	8+	1	84	0.011905	
+A-C	microhomology	terminal_exact_ge3	3	84	0.035714	
+A-C	microhomology	terminal_exact_mean_bp		84		0.5357
+A-C	microhomology	terminal_exact_median_bp		84		0.0000
+A-C	terminal_exact_length_distribution	0	56	84	0.666667	
+A-C	terminal_exact_length_distribution	1	19	84	0.226190	
+A-C	terminal_exact_length_distribution	2	6	84	0.071429	
+A-C	terminal_exact_length_distribution	3	1	84	0.011905	
+A-C	terminal_exact_length_distribution	4	1	84	0.011905	
+A-C	terminal_exact_length_distribution	5	0	84	0.000000	
+A-C	terminal_exact_length_distribution	6	0	84	0.000000	
+A-C	terminal_exact_length_distribution	7	1	84	0.011905	
+A-C	terminal_exact_length_distribution	8+	0	84	0.000000	
+A-C	microhomology	flanking_slop5_ge3	76	84	0.904762	
+A-C	microhomology	flanking_slop5_mean_bp		84		5.2738
+A-C	microhomology	flanking_slop5_median_bp		84		4.0000
+A-C	flanking_slop5_length_distribution	0	0	84	0.000000	
+A-C	flanking_slop5_length_distribution	1	0	84	0.000000	
+A-C	flanking_slop5_length_distribution	2	8	84	0.095238	
+A-C	flanking_slop5_length_distribution	3	28	84	0.333333	
+A-C	flanking_slop5_length_distribution	4	12	84	0.142857	
+A-C	flanking_slop5_length_distribution	5	16	84	0.190476	
+A-C	flanking_slop5_length_distribution	6	8	84	0.095238	
+A-C	flanking_slop5_length_distribution	7	1	84	0.011905	
+A-C	flanking_slop5_length_distribution	8+	11	84	0.130952	
+A-C	microhomology	terminal_slop5_ge3	21	84	0.250000	
+A-C	microhomology	terminal_slop5_mean_bp		84		2.1310
+A-C	microhomology	terminal_slop5_median_bp		84		2.0000
+A-C	terminal_slop5_length_distribution	0	0	84	0.000000	
+A-C	terminal_slop5_length_distribution	1	22	84	0.261905	
+A-C	terminal_slop5_length_distribution	2	41	84	0.488095	
+A-C	terminal_slop5_length_distribution	3	13	84	0.154762	
+A-C	terminal_slop5_length_distribution	4	6	84	0.071429	
+A-C	terminal_slop5_length_distribution	5	1	84	0.011905	
+A-C	terminal_slop5_length_distribution	6	0	84	0.000000	
+A-C	terminal_slop5_length_distribution	7	1	84	0.011905	
+A-C	terminal_slop5_length_distribution	8+	0	84	0.000000	
+A-C	microhomology	flanking_fuzzy1_id80_ge5	6	84	0.071429	
+A-C	microhomology	flanking_fuzzy1_id80_mean_bp		84		1.2738
+A-C	microhomology	flanking_fuzzy1_id80_median_bp		84		0.0000
+A-C	flanking_fuzzy1_id80_length_distribution	0	44	84	0.523810	
+A-C	flanking_fuzzy1_id80_length_distribution	1	22	84	0.261905	
+A-C	flanking_fuzzy1_id80_length_distribution	2	8	84	0.095238	
+A-C	flanking_fuzzy1_id80_length_distribution	3	4	84	0.047619	
+A-C	flanking_fuzzy1_id80_length_distribution	4	0	84	0.000000	
+A-C	flanking_fuzzy1_id80_length_distribution	5	4	84	0.047619	
+A-C	flanking_fuzzy1_id80_length_distribution	6	0	84	0.000000	
+A-C	flanking_fuzzy1_id80_length_distribution	7	0	84	0.000000	
+A-C	flanking_fuzzy1_id80_length_distribution	8+	2	84	0.023810	
+A-C	microhomology	terminal_fuzzy1_id80_ge5	24	84	0.285714	
+A-C	microhomology	terminal_fuzzy1_id80_mean_bp		84		3.7976
+A-C	microhomology	terminal_fuzzy1_id80_median_bp		84		1.0000
+A-C	terminal_fuzzy1_id80_length_distribution	0	32	84	0.380952	
+A-C	terminal_fuzzy1_id80_length_distribution	1	12	84	0.142857	
+A-C	terminal_fuzzy1_id80_length_distribution	2	8	84	0.095238	
+A-C	terminal_fuzzy1_id80_length_distribution	3	5	84	0.059524	
+A-C	terminal_fuzzy1_id80_length_distribution	4	3	84	0.035714	
+A-C	terminal_fuzzy1_id80_length_distribution	5	6	84	0.071429	
+A-C	terminal_fuzzy1_id80_length_distribution	6	2	84	0.023810	
+A-C	terminal_fuzzy1_id80_length_distribution	7	2	84	0.023810	
+A-C	terminal_fuzzy1_id80_length_distribution	8+	14	84	0.166667	
+A-C	microhomology	flanking_fuzzy1_id80_slop5_ge5	78	84	0.928571	
+A-C	microhomology	flanking_fuzzy1_id80_slop5_mean_bp		84		7.8333
+A-C	microhomology	flanking_fuzzy1_id80_slop5_median_bp		84		6.0000
+A-C	flanking_fuzzy1_id80_slop5_length_distribution	0	0	84	0.000000	
+A-C	flanking_fuzzy1_id80_slop5_length_distribution	1	0	84	0.000000	
+A-C	flanking_fuzzy1_id80_slop5_length_distribution	2	2	84	0.023810	
+A-C	flanking_fuzzy1_id80_slop5_length_distribution	3	4	84	0.047619	
+A-C	flanking_fuzzy1_id80_slop5_length_distribution	4	0	84	0.000000	
+A-C	flanking_fuzzy1_id80_slop5_length_distribution	5	18	84	0.214286	
+A-C	flanking_fuzzy1_id80_slop5_length_distribution	6	27	84	0.321429	
+A-C	flanking_fuzzy1_id80_slop5_length_distribution	7	12	84	0.142857	
+A-C	flanking_fuzzy1_id80_slop5_length_distribution	8+	21	84	0.250000	
+A-C	microhomology	terminal_fuzzy1_id80_slop5_ge5	71	84	0.845238	
+A-C	microhomology	terminal_fuzzy1_id80_slop5_mean_bp		84		8.9167
+A-C	microhomology	terminal_fuzzy1_id80_slop5_median_bp		84		7.0000
+A-C	terminal_fuzzy1_id80_slop5_length_distribution	0	0	84	0.000000	
+A-C	terminal_fuzzy1_id80_slop5_length_distribution	1	1	84	0.011905	
+A-C	terminal_fuzzy1_id80_slop5_length_distribution	2	7	84	0.083333	
+A-C	terminal_fuzzy1_id80_slop5_length_distribution	3	5	84	0.059524	
+A-C	terminal_fuzzy1_id80_slop5_length_distribution	4	0	84	0.000000	
+A-C	terminal_fuzzy1_id80_slop5_length_distribution	5	11	84	0.130952	
+A-C	terminal_fuzzy1_id80_slop5_length_distribution	6	16	84	0.190476	
+A-C	terminal_fuzzy1_id80_slop5_length_distribution	7	10	84	0.119048	
+A-C	terminal_fuzzy1_id80_slop5_length_distribution	8+	34	84	0.404762	
+A-C	left_flank_3mer	CCA	5	84	0.059524	
+A-C	left_flank_3mer	GTT	4	84	0.047619	
+A-C	left_flank_3mer	AAA	3	84	0.035714	
+A-C	left_flank_3mer	CCC	3	84	0.035714	
+A-C	left_flank_3mer	ACG	3	84	0.035714	
+A-C	left_flank_3mer	CTG	3	84	0.035714	
+A-C	left_flank_3mer	ATT	3	84	0.035714	
+A-C	left_flank_3mer	CAC	3	84	0.035714	
+A-C	left_flank_3mer	GAC	3	84	0.035714	
+A-C	left_flank_3mer	GAG	3	84	0.035714	
+A-C	left_flank_3mer	AAG	3	84	0.035714	
+A-C	left_flank_3mer	AAT	3	84	0.035714	
+A-C	source_start_3mer	AAA	6	84	0.071429	
+A-C	source_start_3mer	TAA	4	84	0.047619	
+A-C	source_start_3mer	CAC	4	84	0.047619	
+A-C	source_start_3mer	ATC	4	84	0.047619	
+A-C	source_start_3mer	TTT	4	84	0.047619	
+A-C	source_start_3mer	TTA	4	84	0.047619	
+A-C	source_start_3mer	CCC	4	84	0.047619	
+A-C	source_start_3mer	CTG	4	84	0.047619	
+A-C	source_start_3mer	ACA	3	84	0.035714	
+A-C	source_start_3mer	ATG	3	84	0.035714	
+A-C	source_start_3mer	CAG	3	84	0.035714	
+A-C	source_start_3mer	GGG	2	84	0.023810	
+A-C	source_end_3mer	AAA	5	84	0.059524	
+A-C	source_end_3mer	TTT	4	84	0.047619	
+A-C	source_end_3mer	GGG	3	84	0.035714	
+A-C	source_end_3mer	CAT	3	84	0.035714	
+A-C	source_end_3mer	TTA	3	84	0.035714	
+A-C	source_end_3mer	GAA	3	84	0.035714	
+A-C	source_end_3mer	AGG	3	84	0.035714	
+A-C	source_end_3mer	CAC	3	84	0.035714	
+A-C	source_end_3mer	CTT	3	84	0.035714	
+A-C	source_end_3mer	ACA	3	84	0.035714	
+A-C	source_end_3mer	CAG	3	84	0.035714	
+A-C	source_end_3mer	GGC	2	84	0.023810	
+A-C	right_flank_3mer	GGC	5	84	0.059524	
+A-C	right_flank_3mer	TCA	4	84	0.047619	
+A-C	right_flank_3mer	CTA	4	84	0.047619	
+A-C	right_flank_3mer	CCT	3	84	0.035714	
+A-C	right_flank_3mer	GAG	3	84	0.035714	
+A-C	right_flank_3mer	CTG	3	84	0.035714	
+A-C	right_flank_3mer	GTT	3	84	0.035714	
+A-C	right_flank_3mer	AAA	3	84	0.035714	
+A-C	right_flank_3mer	TGG	3	84	0.035714	
+A-C	right_flank_3mer	GCC	3	84	0.035714	
+A-C	right_flank_3mer	AAG	3	84	0.035714	
+A-C	right_flank_3mer	TGC	3	84	0.035714	
+A-C	source_start_end_3mer_pair	GAG>TTT	2	84	0.023810	
+A-C	source_start_end_3mer_pair	ATT>AAG	2	84	0.023810	
+A-C	source_start_end_3mer_pair	ATG>AAA	2	84	0.023810	
+A-C	source_start_end_3mer_pair	AAA>AAA	2	84	0.023810	
+A-C	source_start_end_3mer_pair	CAC>CAC	2	84	0.023810	
+A-C	source_start_end_3mer_pair	GGG>GGG	1	84	0.011905	
+A-C	source_start_end_3mer_pair	TAA>CAT	1	84	0.011905	
+A-C	source_start_end_3mer_pair	CTC>CTA	1	84	0.011905	
+A-C	source_start_end_3mer_pair	CAC>GGC	1	84	0.011905	
+A-C	source_start_end_3mer_pair	TAT>TTA	1	84	0.011905	
+A-C	source_start_end_3mer_pair	GAA>TTC	1	84	0.011905	
+A-C	source_start_end_3mer_pair	AGG>GAA	1	84	0.011905	
+A-C	motif_gc	start_end_6bp_gc_mean		84		2.6190
+A-C	motif_gc	start_end_6bp_gc_median		84		3.0000
+B	counts	candidate_rows	28			28
+B	counts	unique_variant_alleles	28			28
+B	microhomology	flanking_exact_ge3	1	28	0.035714	
+B	microhomology	flanking_exact_mean_bp		28		0.6071
+B	microhomology	flanking_exact_median_bp		28		0.0000
+B	flanking_exact_length_distribution	0	15	28	0.535714	
+B	flanking_exact_length_distribution	1	10	28	0.357143	
+B	flanking_exact_length_distribution	2	2	28	0.071429	
+B	flanking_exact_length_distribution	3	1	28	0.035714	
+B	flanking_exact_length_distribution	4	0	28	0.000000	
+B	flanking_exact_length_distribution	5	0	28	0.000000	
+B	flanking_exact_length_distribution	6	0	28	0.000000	
+B	flanking_exact_length_distribution	7	0	28	0.000000	
+B	flanking_exact_length_distribution	8+	0	28	0.000000	
+B	microhomology	terminal_exact_ge3	1	28	0.035714	
+B	microhomology	terminal_exact_mean_bp		28		0.6071
+B	microhomology	terminal_exact_median_bp		28		0.0000
+B	terminal_exact_length_distribution	0	17	28	0.607143	
+B	terminal_exact_length_distribution	1	7	28	0.250000	
+B	terminal_exact_length_distribution	2	3	28	0.107143	
+B	terminal_exact_length_distribution	3	0	28	0.000000	
+B	terminal_exact_length_distribution	4	1	28	0.035714	
+B	terminal_exact_length_distribution	5	0	28	0.000000	
+B	terminal_exact_length_distribution	6	0	28	0.000000	
+B	terminal_exact_length_distribution	7	0	28	0.000000	
+B	terminal_exact_length_distribution	8+	0	28	0.000000	
+B	microhomology	flanking_slop5_ge3	23	28	0.821429	
+B	microhomology	flanking_slop5_mean_bp		28		4.6429
+B	microhomology	flanking_slop5_median_bp		28		4.0000
+B	flanking_slop5_length_distribution	0	0	28	0.000000	
+B	flanking_slop5_length_distribution	1	0	28	0.000000	
+B	flanking_slop5_length_distribution	2	5	28	0.178571	
+B	flanking_slop5_length_distribution	3	8	28	0.285714	
+B	flanking_slop5_length_distribution	4	4	28	0.142857	
+B	flanking_slop5_length_distribution	5	6	28	0.214286	
+B	flanking_slop5_length_distribution	6	2	28	0.071429	
+B	flanking_slop5_length_distribution	7	0	28	0.000000	
+B	flanking_slop5_length_distribution	8+	3	28	0.107143	
+B	microhomology	terminal_slop5_ge3	5	28	0.178571	
+B	microhomology	terminal_slop5_mean_bp		28		2.0357
+B	microhomology	terminal_slop5_median_bp		28		2.0000
+B	terminal_slop5_length_distribution	0	0	28	0.000000	
+B	terminal_slop5_length_distribution	1	7	28	0.250000	
+B	terminal_slop5_length_distribution	2	16	28	0.571429	
+B	terminal_slop5_length_distribution	3	3	28	0.107143	
+B	terminal_slop5_length_distribution	4	1	28	0.035714	
+B	terminal_slop5_length_distribution	5	1	28	0.035714	
+B	terminal_slop5_length_distribution	6	0	28	0.000000	
+B	terminal_slop5_length_distribution	7	0	28	0.000000	
+B	terminal_slop5_length_distribution	8+	0	28	0.000000	
+B	microhomology	flanking_fuzzy1_id80_ge5	1	28	0.035714	
+B	microhomology	flanking_fuzzy1_id80_mean_bp		28		0.6786
+B	microhomology	flanking_fuzzy1_id80_median_bp		28		0.0000
+B	flanking_fuzzy1_id80_length_distribution	0	15	28	0.535714	
+B	flanking_fuzzy1_id80_length_distribution	1	10	28	0.357143	
+B	flanking_fuzzy1_id80_length_distribution	2	2	28	0.071429	
+B	flanking_fuzzy1_id80_length_distribution	3	0	28	0.000000	
+B	flanking_fuzzy1_id80_length_distribution	4	0	28	0.000000	
+B	flanking_fuzzy1_id80_length_distribution	5	1	28	0.035714	
+B	flanking_fuzzy1_id80_length_distribution	6	0	28	0.000000	
+B	flanking_fuzzy1_id80_length_distribution	7	0	28	0.000000	
+B	flanking_fuzzy1_id80_length_distribution	8+	0	28	0.000000	
+B	microhomology	terminal_fuzzy1_id80_ge5	11	28	0.392857	
+B	microhomology	terminal_fuzzy1_id80_mean_bp		28		6.0714
+B	microhomology	terminal_fuzzy1_id80_median_bp		28		2.5000
+B	terminal_fuzzy1_id80_length_distribution	0	7	28	0.250000	
+B	terminal_fuzzy1_id80_length_distribution	1	3	28	0.107143	
+B	terminal_fuzzy1_id80_length_distribution	2	4	28	0.142857	
+B	terminal_fuzzy1_id80_length_distribution	3	2	28	0.071429	
+B	terminal_fuzzy1_id80_length_distribution	4	1	28	0.035714	
+B	terminal_fuzzy1_id80_length_distribution	5	3	28	0.107143	
+B	terminal_fuzzy1_id80_length_distribution	6	0	28	0.000000	
+B	terminal_fuzzy1_id80_length_distribution	7	0	28	0.000000	
+B	terminal_fuzzy1_id80_length_distribution	8+	8	28	0.285714	
+B	microhomology	flanking_fuzzy1_id80_slop5_ge5	26	28	0.928571	
+B	microhomology	flanking_fuzzy1_id80_slop5_mean_bp		28		7.2857
+B	microhomology	flanking_fuzzy1_id80_slop5_median_bp		28		6.0000
+B	flanking_fuzzy1_id80_slop5_length_distribution	0	0	28	0.000000	
+B	flanking_fuzzy1_id80_slop5_length_distribution	1	0	28	0.000000	
+B	flanking_fuzzy1_id80_slop5_length_distribution	2	1	28	0.035714	
+B	flanking_fuzzy1_id80_slop5_length_distribution	3	1	28	0.035714	
+B	flanking_fuzzy1_id80_slop5_length_distribution	4	0	28	0.000000	
+B	flanking_fuzzy1_id80_slop5_length_distribution	5	7	28	0.250000	
+B	flanking_fuzzy1_id80_slop5_length_distribution	6	12	28	0.428571	
+B	flanking_fuzzy1_id80_slop5_length_distribution	7	1	28	0.035714	
+B	flanking_fuzzy1_id80_slop5_length_distribution	8+	6	28	0.214286	
+B	microhomology	terminal_fuzzy1_id80_slop5_ge5	24	28	0.857143	
+B	microhomology	terminal_fuzzy1_id80_slop5_mean_bp		28		9.9643
+B	microhomology	terminal_fuzzy1_id80_slop5_median_bp		28		6.5000
+B	terminal_fuzzy1_id80_slop5_length_distribution	0	0	28	0.000000	
+B	terminal_fuzzy1_id80_slop5_length_distribution	1	0	28	0.000000	
+B	terminal_fuzzy1_id80_slop5_length_distribution	2	3	28	0.107143	
+B	terminal_fuzzy1_id80_slop5_length_distribution	3	1	28	0.035714	
+B	terminal_fuzzy1_id80_slop5_length_distribution	4	0	28	0.000000	
+B	terminal_fuzzy1_id80_slop5_length_distribution	5	4	28	0.142857	
+B	terminal_fuzzy1_id80_slop5_length_distribution	6	6	28	0.214286	
+B	terminal_fuzzy1_id80_slop5_length_distribution	7	2	28	0.071429	
+B	terminal_fuzzy1_id80_slop5_length_distribution	8+	12	28	0.428571	
+B	left_flank_3mer	AAA	2	28	0.071429	
+B	left_flank_3mer	CCC	2	28	0.071429	
+B	left_flank_3mer	GAC	2	28	0.071429	
+B	left_flank_3mer	ACT	1	28	0.035714	
+B	left_flank_3mer	GGT	1	28	0.035714	
+B	left_flank_3mer	ACC	1	28	0.035714	
+B	left_flank_3mer	ACG	1	28	0.035714	
+B	left_flank_3mer	TAA	1	28	0.035714	
+B	left_flank_3mer	TAG	1	28	0.035714	
+B	left_flank_3mer	CCA	1	28	0.035714	
+B	left_flank_3mer	CCT	1	28	0.035714	
+B	left_flank_3mer	ACA	1	28	0.035714	
+B	source_start_3mer	TAA	2	28	0.071429	
+B	source_start_3mer	CAC	2	28	0.071429	
+B	source_start_3mer	GAA	2	28	0.071429	
+B	source_start_3mer	AAA	2	28	0.071429	
+B	source_start_3mer	ATG	2	28	0.071429	
+B	source_start_3mer	GGG	1	28	0.035714	
+B	source_start_3mer	CTC	1	28	0.035714	
+B	source_start_3mer	GAG	1	28	0.035714	
+B	source_start_3mer	TAT	1	28	0.035714	
+B	source_start_3mer	ATT	1	28	0.035714	
+B	source_start_3mer	AGG	1	28	0.035714	
+B	source_start_3mer	ACA	1	28	0.035714	
+B	source_end_3mer	CAT	2	28	0.071429	
+B	source_end_3mer	GAA	2	28	0.071429	
+B	source_end_3mer	AAA	2	28	0.071429	
+B	source_end_3mer	GGG	1	28	0.035714	
+B	source_end_3mer	CTA	1	28	0.035714	
+B	source_end_3mer	GGC	1	28	0.035714	
+B	source_end_3mer	TTT	1	28	0.035714	
+B	source_end_3mer	TTA	1	28	0.035714	
+B	source_end_3mer	TTC	1	28	0.035714	
+B	source_end_3mer	AAG	1	28	0.035714	
+B	source_end_3mer	TGC	1	28	0.035714	
+B	source_end_3mer	AGG	1	28	0.035714	
+B	right_flank_3mer	TCA	3	28	0.107143	
+B	right_flank_3mer	CCT	2	28	0.071429	
+B	right_flank_3mer	CTT	2	28	0.071429	
+B	right_flank_3mer	GGC	2	28	0.071429	
+B	right_flank_3mer	CTA	2	28	0.071429	
+B	right_flank_3mer	TAA	2	28	0.071429	
+B	right_flank_3mer	ATA	1	28	0.035714	
+B	right_flank_3mer	TGA	1	28	0.035714	
+B	right_flank_3mer	GAG	1	28	0.035714	
+B	right_flank_3mer	ACT	1	28	0.035714	
+B	right_flank_3mer	TGT	1	28	0.035714	
+B	right_flank_3mer	CTG	1	28	0.035714	
+B	source_start_end_3mer_pair	ATG>AAA	2	28	0.071429	
+B	source_start_end_3mer_pair	GGG>GGG	1	28	0.035714	
+B	source_start_end_3mer_pair	TAA>CAT	1	28	0.035714	
+B	source_start_end_3mer_pair	CTC>CTA	1	28	0.035714	
+B	source_start_end_3mer_pair	CAC>GGC	1	28	0.035714	
+B	source_start_end_3mer_pair	GAG>TTT	1	28	0.035714	
+B	source_start_end_3mer_pair	TAT>TTA	1	28	0.035714	
+B	source_start_end_3mer_pair	GAA>TTC	1	28	0.035714	
+B	source_start_end_3mer_pair	ATT>AAG	1	28	0.035714	
+B	source_start_end_3mer_pair	AGG>GAA	1	28	0.035714	
+B	source_start_end_3mer_pair	ACA>TGC	1	28	0.035714	
+B	source_start_end_3mer_pair	AAA>AGG	1	28	0.035714	
+B	motif_gc	start_end_6bp_gc_mean		28		2.3571
+B	motif_gc	start_end_6bp_gc_median		28		2.0000
+C	counts	candidate_rows	56			56
+C	counts	unique_variant_alleles	56			56
+C	microhomology	flanking_exact_ge3	8	56	0.142857	
+C	microhomology	flanking_exact_mean_bp		56		1.1786
+C	microhomology	flanking_exact_median_bp		56		0.0000
+C	flanking_exact_length_distribution	0	30	56	0.535714	
+C	flanking_exact_length_distribution	1	12	56	0.214286	
+C	flanking_exact_length_distribution	2	6	56	0.107143	
+C	flanking_exact_length_distribution	3	6	56	0.107143	
+C	flanking_exact_length_distribution	4	1	56	0.017857	
+C	flanking_exact_length_distribution	5	0	56	0.000000	
+C	flanking_exact_length_distribution	6	0	56	0.000000	
+C	flanking_exact_length_distribution	7	0	56	0.000000	
+C	flanking_exact_length_distribution	8+	1	56	0.017857	
+C	microhomology	terminal_exact_ge3	2	56	0.035714	
+C	microhomology	terminal_exact_mean_bp		56		0.5000
+C	microhomology	terminal_exact_median_bp		56		0.0000
+C	terminal_exact_length_distribution	0	39	56	0.696429	
+C	terminal_exact_length_distribution	1	12	56	0.214286	
+C	terminal_exact_length_distribution	2	3	56	0.053571	
+C	terminal_exact_length_distribution	3	1	56	0.017857	
+C	terminal_exact_length_distribution	4	0	56	0.000000	
+C	terminal_exact_length_distribution	5	0	56	0.000000	
+C	terminal_exact_length_distribution	6	0	56	0.000000	
+C	terminal_exact_length_distribution	7	1	56	0.017857	
+C	terminal_exact_length_distribution	8+	0	56	0.000000	
+C	microhomology	flanking_slop5_ge3	53	56	0.946429	
+C	microhomology	flanking_slop5_mean_bp		56		5.5893
+C	microhomology	flanking_slop5_median_bp		56		4.0000
+C	flanking_slop5_length_distribution	0	0	56	0.000000	
+C	flanking_slop5_length_distribution	1	0	56	0.000000	
+C	flanking_slop5_length_distribution	2	3	56	0.053571	
+C	flanking_slop5_length_distribution	3	20	56	0.357143	
+C	flanking_slop5_length_distribution	4	8	56	0.142857	
+C	flanking_slop5_length_distribution	5	10	56	0.178571	
+C	flanking_slop5_length_distribution	6	6	56	0.107143	
+C	flanking_slop5_length_distribution	7	1	56	0.017857	
+C	flanking_slop5_length_distribution	8+	8	56	0.142857	
+C	microhomology	terminal_slop5_ge3	16	56	0.285714	
+C	microhomology	terminal_slop5_mean_bp		56		2.1786
+C	microhomology	terminal_slop5_median_bp		56		2.0000
+C	terminal_slop5_length_distribution	0	0	56	0.000000	
+C	terminal_slop5_length_distribution	1	15	56	0.267857	
+C	terminal_slop5_length_distribution	2	25	56	0.446429	
+C	terminal_slop5_length_distribution	3	10	56	0.178571	
+C	terminal_slop5_length_distribution	4	5	56	0.089286	
+C	terminal_slop5_length_distribution	5	0	56	0.000000	
+C	terminal_slop5_length_distribution	6	0	56	0.000000	
+C	terminal_slop5_length_distribution	7	1	56	0.017857	
+C	terminal_slop5_length_distribution	8+	0	56	0.000000	
+C	microhomology	flanking_fuzzy1_id80_ge5	5	56	0.089286	
+C	microhomology	flanking_fuzzy1_id80_mean_bp		56		1.5714
+C	microhomology	flanking_fuzzy1_id80_median_bp		56		0.0000
+C	flanking_fuzzy1_id80_length_distribution	0	29	56	0.517857	
+C	flanking_fuzzy1_id80_length_distribution	1	12	56	0.214286	
+C	flanking_fuzzy1_id80_length_distribution	2	6	56	0.107143	
+C	flanking_fuzzy1_id80_length_distribution	3	4	56	0.071429	
+C	flanking_fuzzy1_id80_length_distribution	4	0	56	0.000000	
+C	flanking_fuzzy1_id80_length_distribution	5	3	56	0.053571	
+C	flanking_fuzzy1_id80_length_distribution	6	0	56	0.000000	
+C	flanking_fuzzy1_id80_length_distribution	7	0	56	0.000000	
+C	flanking_fuzzy1_id80_length_distribution	8+	2	56	0.035714	
+C	microhomology	terminal_fuzzy1_id80_ge5	13	56	0.232143	
+C	microhomology	terminal_fuzzy1_id80_mean_bp		56		2.6607
+C	microhomology	terminal_fuzzy1_id80_median_bp		56		1.0000
+C	terminal_fuzzy1_id80_length_distribution	0	25	56	0.446429	
+C	terminal_fuzzy1_id80_length_distribution	1	9	56	0.160714	
+C	terminal_fuzzy1_id80_length_distribution	2	4	56	0.071429	
+C	terminal_fuzzy1_id80_length_distribution	3	3	56	0.053571	
+C	terminal_fuzzy1_id80_length_distribution	4	2	56	0.035714	
+C	terminal_fuzzy1_id80_length_distribution	5	3	56	0.053571	
+C	terminal_fuzzy1_id80_length_distribution	6	2	56	0.035714	
+C	terminal_fuzzy1_id80_length_distribution	7	2	56	0.035714	
+C	terminal_fuzzy1_id80_length_distribution	8+	6	56	0.107143	
+C	microhomology	flanking_fuzzy1_id80_slop5_ge5	52	56	0.928571	
+C	microhomology	flanking_fuzzy1_id80_slop5_mean_bp		56		8.1071
+C	microhomology	flanking_fuzzy1_id80_slop5_median_bp		56		6.0000
+C	flanking_fuzzy1_id80_slop5_length_distribution	0	0	56	0.000000	
+C	flanking_fuzzy1_id80_slop5_length_distribution	1	0	56	0.000000	
+C	flanking_fuzzy1_id80_slop5_length_distribution	2	1	56	0.017857	
+C	flanking_fuzzy1_id80_slop5_length_distribution	3	3	56	0.053571	
+C	flanking_fuzzy1_id80_slop5_length_distribution	4	0	56	0.000000	
+C	flanking_fuzzy1_id80_slop5_length_distribution	5	11	56	0.196429	
+C	flanking_fuzzy1_id80_slop5_length_distribution	6	15	56	0.267857	
+C	flanking_fuzzy1_id80_slop5_length_distribution	7	11	56	0.196429	
+C	flanking_fuzzy1_id80_slop5_length_distribution	8+	15	56	0.267857	
+C	microhomology	terminal_fuzzy1_id80_slop5_ge5	47	56	0.839286	
+C	microhomology	terminal_fuzzy1_id80_slop5_mean_bp		56		8.3929
+C	microhomology	terminal_fuzzy1_id80_slop5_median_bp		56		7.0000
+C	terminal_fuzzy1_id80_slop5_length_distribution	0	0	56	0.000000	
+C	terminal_fuzzy1_id80_slop5_length_distribution	1	1	56	0.017857	
+C	terminal_fuzzy1_id80_slop5_length_distribution	2	4	56	0.071429	
+C	terminal_fuzzy1_id80_slop5_length_distribution	3	4	56	0.071429	
+C	terminal_fuzzy1_id80_slop5_length_distribution	4	0	56	0.000000	
+C	terminal_fuzzy1_id80_slop5_length_distribution	5	7	56	0.125000	
+C	terminal_fuzzy1_id80_slop5_length_distribution	6	10	56	0.178571	
+C	terminal_fuzzy1_id80_slop5_length_distribution	7	8	56	0.142857	
+C	terminal_fuzzy1_id80_slop5_length_distribution	8+	22	56	0.392857	
+C	left_flank_3mer	CCA	4	56	0.071429	
+C	left_flank_3mer	GAG	3	56	0.053571	
+C	left_flank_3mer	GTT	3	56	0.053571	
+C	left_flank_3mer	AAG	3	56	0.053571	
+C	left_flank_3mer	AAT	3	56	0.053571	
+C	left_flank_3mer	TGT	2	56	0.035714	
+C	left_flank_3mer	CTG	2	56	0.035714	
+C	left_flank_3mer	TTG	2	56	0.035714	
+C	left_flank_3mer	TGC	2	56	0.035714	
+C	left_flank_3mer	TCG	2	56	0.035714	
+C	left_flank_3mer	ACG	2	56	0.035714	
+C	left_flank_3mer	TCT	2	56	0.035714	
+C	source_start_3mer	AAA	4	56	0.071429	
+C	source_start_3mer	TTA	4	56	0.071429	
+C	source_start_3mer	CCC	4	56	0.071429	
+C	source_start_3mer	CTG	4	56	0.071429	
+C	source_start_3mer	CAG	3	56	0.053571	
+C	source_start_3mer	ATC	3	56	0.053571	
+C	source_start_3mer	TTT	3	56	0.053571	
+C	source_start_3mer	ACA	2	56	0.035714	
+C	source_start_3mer	TAA	2	56	0.035714	
+C	source_start_3mer	AAC	2	56	0.035714	
+C	source_start_3mer	CAC	2	56	0.035714	
+C	source_start_3mer	ATG	1	56	0.017857	
+C	source_end_3mer	AAA	3	56	0.053571	
+C	source_end_3mer	TTT	3	56	0.053571	
+C	source_end_3mer	CAG	3	56	0.053571	
+C	source_end_3mer	CTT	2	56	0.035714	
+C	source_end_3mer	CCA	2	56	0.035714	
+C	source_end_3mer	AGG	2	56	0.035714	
+C	source_end_3mer	TGA	2	56	0.035714	
+C	source_end_3mer	CCC	2	56	0.035714	
+C	source_end_3mer	ACC	2	56	0.035714	
+C	source_end_3mer	ACA	2	56	0.035714	
+C	source_end_3mer	TTA	2	56	0.035714	
+C	source_end_3mer	CAC	2	56	0.035714	
+C	right_flank_3mer	GGC	3	56	0.053571	
+C	right_flank_3mer	TGG	3	56	0.053571	
+C	right_flank_3mer	GCC	3	56	0.053571	
+C	right_flank_3mer	AAG	3	56	0.053571	
+C	right_flank_3mer	TGC	3	56	0.053571	
+C	right_flank_3mer	GTG	2	56	0.035714	
+C	right_flank_3mer	AAA	2	56	0.035714	
+C	right_flank_3mer	TTG	2	56	0.035714	
+C	right_flank_3mer	CTA	2	56	0.035714	
+C	right_flank_3mer	CCC	2	56	0.035714	
+C	right_flank_3mer	AAT	2	56	0.035714	
+C	right_flank_3mer	CAG	2	56	0.035714	
+C	source_start_end_3mer_pair	AAA>AAA	2	56	0.035714	
+C	source_start_end_3mer_pair	CAC>CAC	2	56	0.035714	
+C	source_start_end_3mer_pair	AAA>TGT	1	56	0.017857	
+C	source_start_end_3mer_pair	TTA>TAT	1	56	0.017857	
+C	source_start_end_3mer_pair	ACA>TCA	1	56	0.017857	
+C	source_start_end_3mer_pair	TAA>CTT	1	56	0.017857	
+C	source_start_end_3mer_pair	ATG>AGT	1	56	0.017857	
+C	source_start_end_3mer_pair	CAG>CCA	1	56	0.017857	
+C	source_start_end_3mer_pair	AAC>AGG	1	56	0.017857	
+C	source_start_end_3mer_pair	CAG>GGC	1	56	0.017857	
+C	source_start_end_3mer_pair	TAA>CCA	1	56	0.017857	
+C	source_start_end_3mer_pair	GTG>TGA	1	56	0.017857	
+C	motif_gc	start_end_6bp_gc_mean		56		2.7500
+C	motif_gc	start_end_6bp_gc_median		56		3.0000
+A-C	matched_random_baseline	flanking_exact_observed_ge3	9	84	0.107143	
+A-C	matched_random_baseline	flanking_exact_random_ge3	673	16800	0.040060	
+A-C	matched_random_baseline	flanking_exact_observed_over_random				2.6746
+A-C	matched_random_baseline	terminal_exact_observed_ge3	3	84	0.035714	
+A-C	matched_random_baseline	terminal_exact_random_ge3	77	16800	0.004583	
+A-C	matched_random_baseline	terminal_exact_observed_over_random				7.7922
+A-C	matched_random_baseline	flanking_slop5_observed_ge3	76	84	0.904762	
+A-C	matched_random_baseline	flanking_slop5_random_ge3	14965	16800	0.890774	
+A-C	matched_random_baseline	flanking_slop5_observed_over_random				1.0157
+A-C	matched_random_baseline	terminal_slop5_observed_ge3	21	84	0.250000	
+A-C	matched_random_baseline	terminal_slop5_random_ge3	2582	16800	0.153690	
+A-C	matched_random_baseline	terminal_slop5_observed_over_random				1.6266
+A-C	matched_random_baseline	flanking_fuzzy1_id80_observed_ge5	6	84	0.071429	
+A-C	matched_random_baseline	flanking_fuzzy1_id80_random_ge5	721	16800	0.042917	
+A-C	matched_random_baseline	flanking_fuzzy1_id80_observed_over_random				1.6644
+A-C	matched_random_baseline	terminal_fuzzy1_id80_observed_ge5	24	84	0.285714	
+A-C	matched_random_baseline	terminal_fuzzy1_id80_random_ge5	609	16800	0.036250	
+A-C	matched_random_baseline	terminal_fuzzy1_id80_observed_over_random				7.8818
+A-C	matched_random_baseline	flanking_fuzzy1_id80_slop5_observed_ge5	78	84	0.928571	
+A-C	matched_random_baseline	flanking_fuzzy1_id80_slop5_random_ge5	14588	16800	0.868333	
+A-C	matched_random_baseline	flanking_fuzzy1_id80_slop5_observed_over_random				1.0694
+A-C	matched_random_baseline	terminal_fuzzy1_id80_slop5_observed_ge5	71	84	0.845238	
+A-C	matched_random_baseline	terminal_fuzzy1_id80_slop5_random_ge5	12168	16800	0.724286	
+A-C	matched_random_baseline	terminal_fuzzy1_id80_slop5_observed_over_random				1.1670

@@ -1,0 +1,7 @@
+step_index	step	source_candidate_rows	unique_inserted_alleles	collapsed_insertion_loci	collapsed_insertion_source_sequence_clusters	unique_source_sequences	fraction_of_all_insertions	percent_of_all_insertions
+1	AB->BA order	1129	1035	1020	1086	1072	0.00970883	0.9709
+2	strict map	388	381	377	384	383	0.00358846	0.3588
+3	sequence/ref QC	311	305	303	307	306	0.00288409	0.2884
+4	limited source ambiguity	307	303	301	303	302	0.00286506	0.2865
+5	no VCF repeat annotation	84	83	82	82	82	0.00078051	0.0781
+6	A-C retained	84	83	82	82	82	0.00078051	0.0781

@@ -1,0 +1,13 @@
+analysis	step	all_insertions	abba_insertions	abba_fraction	abba_percent
+original	source-resolved order	7637	1035	0.13552442	13.5524
+reverse_complement_control	source-resolved order	7637	1042	0.13644101	13.6441
+original	strict map	2511	381	0.15173238	15.1732
+reverse_complement_control	strict map	2511	379	0.15093588	15.0936
+original	sequence/ref QC	1057	305	0.28855251	28.8553
+reverse_complement_control	sequence/ref QC	1057	306	0.28949858	28.9499
+original	unique source sequence	939	303	0.32268371	32.2684
+reverse_complement_control	unique source sequence	939	304	0.32374867	32.3749
+original	no VCF repeat annotation	335	83	0.24776119	24.7761
+reverse_complement_control	no VCF repeat annotation	335	84	0.25074627	25.0746
+original	merge same insertion + similar allele	327	82	0.25076453	25.0765
+reverse_complement_control	merge same insertion + similar allele	327	83	0.25382263	25.3823

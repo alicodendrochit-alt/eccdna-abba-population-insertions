@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="760" viewBox="0 0 1320 760">
+<rect x="0.0" y="0.0" width="1320.0" height="760.0" rx="0.0" fill="#ffffff" stroke="none" stroke-width="0.0"/>
+<text x="54.0" y="42.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:22px;font-weight:800;fill:#17232c;letter-spacing:0px;">Genomic-context overlap after matched filtering</text>
+<rect x="55.0" y="58.0" width="16.0" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="77.0" y="68.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12px;font-weight:400;fill:#5a6764;letter-spacing:0px;">AB-&gt;BA (n=82)</text>
+<rect x="178.0" y="58.0" width="16.0" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="200.0" y="68.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12px;font-weight:400;fill:#5a6764;letter-spacing:0px;">filtered non-AB-&gt;BA (n=245)</text>
+<text x="54.0" y="105.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:800;fill:#17232c;letter-spacing:0px;">Source interval</text>
+<line x1="54.0" y1="117.0" x2="614.0" y2="117.0" stroke="#d7dfda" stroke-width="1.0"/>
+<text x="54.0" y="154.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">gene body</text>
+<rect x="259.0" y="137.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="137.0" width="80.9" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="147.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">47.6%</text>
+<text x="491.0" y="147.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">39/82</text>
+<rect x="259.0" y="154.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="154.0" width="77.0" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="164.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">45.3%</text>
+<text x="491.0" y="164.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">111/245</text>
+<text x="606.0" y="154.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.798</text>
+<text x="54.0" y="224.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">promoter +/-2 kb</text>
+<rect x="259.0" y="207.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="207.0" width="14.5" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="217.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">8.5%</text>
+<text x="491.0" y="217.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">7/82</text>
+<rect x="259.0" y="224.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="224.0" width="10.4" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="234.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">6.1%</text>
+<text x="491.0" y="234.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">15/245</text>
+<text x="606.0" y="224.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.450</text>
+<text x="54.0" y="294.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">CpG island</text>
+<rect x="259.0" y="277.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="277.0" width="2.1" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="287.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">1.2%</text>
+<text x="491.0" y="287.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">1/82</text>
+<rect x="259.0" y="294.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="294.0" width="7.6" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="304.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">4.5%</text>
+<text x="491.0" y="304.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">11/245</text>
+<text x="606.0" y="294.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.307</text>
+<text x="54.0" y="364.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">cCRE</text>
+<rect x="259.0" y="347.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="347.0" width="91.2" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="357.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">53.7%</text>
+<text x="491.0" y="357.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">44/82</text>
+<rect x="259.0" y="364.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="364.0" width="88.8" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="374.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">52.2%</text>
+<text x="491.0" y="374.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">128/245</text>
+<text x="606.0" y="364.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.898</text>
+<text x="54.0" y="434.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">CA-CTCF cCRE</text>
+<rect x="259.0" y="417.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="417.0" width="18.7" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="427.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">11.0%</text>
+<text x="491.0" y="427.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">9/82</text>
+<rect x="259.0" y="434.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="434.0" width="9.0" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="444.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">5.3%</text>
+<text x="491.0" y="444.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">13/245</text>
+<text x="606.0" y="434.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.123</text>
+<text x="54.0" y="504.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">simple repeat</text>
+<rect x="259.0" y="487.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="487.0" width="80.9" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="497.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">47.6%</text>
+<text x="491.0" y="497.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">39/82</text>
+<rect x="259.0" y="504.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="504.0" width="64.5" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="514.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">38.0%</text>
+<text x="491.0" y="514.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">93/245</text>
+<text x="606.0" y="504.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.152</text>
+<text x="54.0" y="574.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">segmental duplication</text>
+<rect x="259.0" y="557.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="557.0" width="27.0" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="567.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">15.9%</text>
+<text x="491.0" y="567.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">13/82</text>
+<rect x="259.0" y="574.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="259.0" y="574.0" width="43.7" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="437.0" y="584.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">25.7%</text>
+<text x="491.0" y="584.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">63/245</text>
+<text x="606.0" y="574.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.071</text>
+<text x="690.0" y="105.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:800;fill:#17232c;letter-spacing:0px;">Insertion +/-500 bp</text>
+<line x1="690.0" y1="117.0" x2="1250.0" y2="117.0" stroke="#d7dfda" stroke-width="1.0"/>
+<text x="690.0" y="154.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">gene body</text>
+<rect x="895.0" y="137.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="137.0" width="74.6" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="147.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">43.9%</text>
+<text x="1127.0" y="147.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">36/82</text>
+<rect x="895.0" y="154.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="154.0" width="77.7" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="164.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">45.7%</text>
+<text x="1127.0" y="164.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">112/245</text>
+<text x="1242.0" y="154.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.799</text>
+<text x="690.0" y="224.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">promoter +/-2 kb</text>
+<rect x="895.0" y="207.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="207.0" width="4.1" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="217.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">2.4%</text>
+<text x="1127.0" y="217.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">2/82</text>
+<rect x="895.0" y="224.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="224.0" width="11.1" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="234.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">6.5%</text>
+<text x="1127.0" y="234.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">16/245</text>
+<text x="1242.0" y="224.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.261</text>
+<text x="690.0" y="294.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">cCRE</text>
+<rect x="895.0" y="277.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="277.0" width="105.7" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="287.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">62.2%</text>
+<text x="1127.0" y="287.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">51/82</text>
+<rect x="895.0" y="294.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="294.0" width="98.5" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="304.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">58.0%</text>
+<text x="1127.0" y="304.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">142/245</text>
+<text x="1242.0" y="294.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.519</text>
+<text x="690.0" y="364.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">CA-CTCF cCRE</text>
+<rect x="895.0" y="347.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="347.0" width="14.5" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="357.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">8.5%</text>
+<text x="1127.0" y="357.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">7/82</text>
+<rect x="895.0" y="364.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="364.0" width="6.2" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="374.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">3.7%</text>
+<text x="1127.0" y="374.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">9/245</text>
+<text x="1242.0" y="364.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.134</text>
+<text x="690.0" y="434.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">promoter-like cCRE</text>
+<rect x="895.0" y="417.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="417.0" width="6.2" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="427.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">3.7%</text>
+<text x="1127.0" y="427.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">3/82</text>
+<rect x="895.0" y="434.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="434.0" width="4.9" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="444.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">2.9%</text>
+<text x="1127.0" y="444.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">7/245</text>
+<text x="1242.0" y="434.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.716</text>
+<text x="690.0" y="504.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">simple repeat</text>
+<rect x="895.0" y="487.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="487.0" width="47.7" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="497.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">28.0%</text>
+<text x="1127.0" y="497.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">23/82</text>
+<rect x="895.0" y="504.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="504.0" width="51.3" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="514.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">30.2%</text>
+<text x="1127.0" y="514.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">74/245</text>
+<text x="1242.0" y="504.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.781</text>
+<text x="690.0" y="574.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:12.5px;font-weight:700;fill:#17232c;letter-spacing:0px;">segmental duplication</text>
+<rect x="895.0" y="557.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="557.0" width="10.4" height="10.0" rx="2.0" fill="#208f87" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="567.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#126d68;letter-spacing:0px;">6.1%</text>
+<text x="1127.0" y="567.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">5/82</text>
+<rect x="895.0" y="574.0" width="170.0" height="10.0" rx="2.0" fill="#edf1ee" stroke="none" stroke-width="0.0"/>
+<rect x="895.0" y="574.0" width="18.7" height="10.0" rx="2.0" fill="#9aa8a2" stroke="none" stroke-width="0.0"/>
+<text x="1073.0" y="584.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:800;fill:#66736f;letter-spacing:0px;">11.0%</text>
+<text x="1127.0" y="584.0" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">27/245</text>
+<text x="1242.0" y="574.0" text-anchor="end" style="font-family:Arial, Helvetica, sans-serif;font-size:10.5px;font-weight:400;fill:#5a6764;letter-spacing:0px;">p=0.282</text>
+</svg>

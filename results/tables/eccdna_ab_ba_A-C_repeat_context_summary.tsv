@@ -1,0 +1,34 @@
+group	feature	count	denominator	fraction	note
+A-C	candidate_rows	84	84	1.000000	source-candidate rows
+A-C	unique_variant_alleles	83	84	0.988095	unique inserted alleles
+transposon_annotation	any_vcf_repeat_annotation	0	84	0.000000	FAM_N, REPEAT_BKP, NESTED_FAM, or ITYPE_N in VCF annotation
+transposon_annotation	vcf_LINE_SINE_Alu_LTR_DNA_annotation	0	84	0.000000	TE-like terms in VCF repeat annotation text
+transposon_annotation	repeat_like_flag	0	84	0.000000	local low-complexity, overlap, or source-ambiguity proxy
+source_interval	simple_repeat	41	84	0.488095	
+source_interval	segmental_duplication	14	84	0.166667	
+source_interval	cCRE_any	44	84	0.523810	
+source_interval	gene_body	39	84	0.464286	
+source_interval	promoter_2kb	7	84	0.083333	
+source_interval	cpg_island	1	84	0.011905	
+source_interval	simple_repeat_or_segmental_duplication	44	84	0.523810	
+insertion_pm500bp	simple_repeat	25	84	0.297619	
+insertion_pm500bp	segmental_duplication	5	84	0.059524	
+insertion_pm500bp	cCRE_any	51	84	0.607143	
+insertion_pm500bp	gene_body	36	84	0.428571	
+insertion_pm500bp	promoter_2kb	2	84	0.023810	
+insertion_pm500bp	cpg_island	3	84	0.035714	
+insertion_pm500bp	simple_repeat_or_segmental_duplication	28	84	0.333333	
+A-C_split	insertion_flank_simple_or_segdup_rows	28	84	0.333333	
+A-C_split	insertion_flank_simple_or_segdup_median_inserted_len_bp	1186	1	1186.000000	value stored in count column
+A-C_split	insertion_flank_simple_or_segdup_terminal_fuzzy_mh_ge5	9	28	0.321429	
+A-C_split	insertion_flank_simple_or_segdup_terminal_exact_mh_ge3	1	28	0.035714	
+A-C_split	insertion_flank_simple_or_segdup_source_simple_repeat	17	28	0.607143	
+A-C_split	insertion_flank_simple_or_segdup_source_segmental_duplication	9	28	0.321429	
+A-C_split	insertion_flank_simple_or_segdup_insertion_cCRE_any	17	28	0.607143	
+A-C_split	no_insertion_flank_simple_or_segdup_rows	56	84	0.666667	
+A-C_split	no_insertion_flank_simple_or_segdup_median_inserted_len_bp	482	1	482.000000	value stored in count column
+A-C_split	no_insertion_flank_simple_or_segdup_terminal_fuzzy_mh_ge5	15	56	0.267857	
+A-C_split	no_insertion_flank_simple_or_segdup_terminal_exact_mh_ge3	2	56	0.035714	
+A-C_split	no_insertion_flank_simple_or_segdup_source_simple_repeat	24	56	0.428571	
+A-C_split	no_insertion_flank_simple_or_segdup_source_segmental_duplication	5	56	0.089286	
+A-C_split	no_insertion_flank_simple_or_segdup_insertion_cCRE_any	34	56	0.607143	
